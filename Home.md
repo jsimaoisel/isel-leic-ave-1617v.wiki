@@ -16,7 +16,7 @@ Mapa de discussões de AVE
    * 15h: livre
    * 16h: livre
 ---
-* 26-julho, quinta-feira
+* 27-julho, quinta-feira
    * 10h: livre
    * 11h: livre
    * 14h: livre
