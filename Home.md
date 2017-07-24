@@ -14,11 +14,11 @@ Mapa de discussões de AVE
    * 11h: livre
    * 14h: livre
    * 15h: livre
-   * 16h: livre
+   * 16h: Grupo 18 - 42224, 42798
 ---
 * 27-julho, quinta-feira
    * 10h: livre
    * 11h: livre
    * 14h: Grupo 1 - 42215,42220,42208
    * 15h: livre
-   * 16h: Grupo 18 - 42224, 42798
+   * 16h: livre
