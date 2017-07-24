@@ -7,7 +7,7 @@ Mapa de discussões de AVE
 * 25-julho, terça-feira
    * 14h: Grupo 4 - 42132,42171,42932
    * 15h: 40505
-   * 16h: livre
+   * 16h: 42195 - grupo16
 ---
 * 26-julho, quarta-feira
    * 10h: Grupo 6 - 41501, 41507 ,41447
