@@ -21,4 +21,4 @@ Mapa de discussões de AVE
    * 11h: livre
    * 14h: Grupo 1 - 42215,42220,42208
    * 15h: Grupo 17 - 39128,40700
-   * 16h: livre
+   * 16h: Grupo 20 - 40686
