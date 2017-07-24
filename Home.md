@@ -12,7 +12,7 @@ Mapa de discussões de AVE
 * 26-julho, quarta-feira
    * 10h: Grupo 6 - 41501, 41507 ,41447
    * 11h: Grupo 13 - 42393, 42177
-   * 14h: livre
+   * 14h: Grupo 7 - 41409, 41421, 41427
    * 15h: Grupo 9 - 40513
    * 16h: Grupo 18 - 42224, 42798
 ---
