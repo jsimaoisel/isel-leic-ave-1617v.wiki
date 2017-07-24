@@ -4,20 +4,19 @@ Mapa de discussões de AVE
 
 *preencher um slot "livre" com número dos alunos*
 
-* 25-julho
-   * 11h: Grupo 4 - 42132,42171,42932
-   * 14h: livre
+* 25-julho, terça-feira
+   * 14h: Grupo 4 - 42132,42171,42932
    * 15h: livre
    * 16h: livre
 ---
-* 26-julho
+* 26-julho, quarta-feira
    * 10h: livre
    * 11h: livre
    * 14h: livre
    * 15h: livre
    * 16h: livre
 ---
-* 26-julho
+* 26-julho, quinta-feira
    * 10h: livre
    * 11h: livre
    * 14h: livre
