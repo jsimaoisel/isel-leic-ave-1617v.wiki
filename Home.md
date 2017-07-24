@@ -10,7 +10,7 @@ Mapa de discussões de AVE
    * 16h: livre
 ---
 * 26-julho, quarta-feira
-   * 10h: livre
+   * 10h: Grupo 6 - 41501, 41507 ,41447
    * 11h: livre
    * 14h: livre
    * 15h: livre
