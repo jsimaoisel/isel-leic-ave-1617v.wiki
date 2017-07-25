@@ -21,8 +21,9 @@ Mapa de discussões de AVE
    * 10h: Grupo 5 - 41531
    * 11h: Grupo 15 - 40531
    * 14h: Grupo 1 - 42215,42220,42208
-   * 15h: Grupo 17 - 39128,40700
+   * 15h: livre
    * 16h: Grupo 20 - 40686
 ---
 * 28-julho, sexta-feira
    * 14h: Grupo 8 - 41375, 41893
+   * 15h: Grupo 17 - 39128,40700
