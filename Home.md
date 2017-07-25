@@ -5,9 +5,10 @@ Mapa de discussões de AVE
 *preencher um slot "livre" com número do grupo e dos alunos*
 
 * 25-julho, terça-feira
+   * 10h: Grupo 11 - 42125, 42161
    * 14h: Grupo 4 - 42132,42171,42932
    * 15h: 40505
-   * 16h: 42195 - grupo16
+   * 16h: Grupo 16 - 42195
 ---
 * 26-julho, quarta-feira
    * 10h: Grupo 6 - 41501, 41507 ,41447
@@ -22,3 +23,6 @@ Mapa de discussões de AVE
    * 14h: Grupo 1 - 42215,42220,42208
    * 15h: Grupo 17 - 39128,40700
    * 16h: Grupo 20 - 40686
+---
+* 28-julho, sexta-feira
+   * 14h: Grupo 8 - 41375, 41893
